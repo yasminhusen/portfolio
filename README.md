@@ -1,6 +1,6 @@
 # Yasmin Husen
 **Junior IT Analyst | IT Help Desk & Technical Support**  
-Edmonton, AB • yasminhusen83@gmail.com • [LinkedIn](#)
+Edmonton, AB • yasminhusen83@gmail.com • [LinkedIn](https://www.linkedin.com/in/yasmin-husen-1a2373293)
 
 ---
 
